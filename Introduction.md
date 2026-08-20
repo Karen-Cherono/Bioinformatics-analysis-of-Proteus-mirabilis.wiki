@@ -1,0 +1,6 @@
+# Background Information
+_Proteus mirabilis_ is a significant community acquired pathogen responsible for approximately 90% of proteus infections and constitutes part of the normal human intestinal flora. _P. mirabilis_ is known to cause severe or persistent gastrointestinal, wound, eye, skin, urinary tract, and respiratory infections.  It is the third most prevalent urinary tract infection (UTI) pathogen globally and additionally, ranked as the second most common cause of catheter-associated urinary tract infections (CAUTIs) in long term catheterized patients.
+
+Most _P. mirabilis_ isolates remain susceptible to standard classes of antibiotics; however, the species is naturally resistant to polymyxins (colistin), nitrofurans, tigecycline, and tetracycline, with reports of multidrug-resistant (MDR) and _extended-spectrum β-lactamase_ _(ESBL)_ producing strains. Currently, there is limited data on _P. mirabilis_ genomic characteristics in Kenya.
+
+This study aims to employ whole-genome sequencing (WGS) to address existing knowledge gaps by characterizing the local population structure, antimicrobial resistance burden, and virulence profiles of circulating strains.
