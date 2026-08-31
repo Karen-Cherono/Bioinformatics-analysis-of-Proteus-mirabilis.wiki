@@ -264,6 +264,24 @@ Confirming installation `prokka --version`
 | FNBMNFLN_00008 | CDS | 744 | flgH | | | Flagellar L-ring protein |
 | FNBMNFLN_00009 | CDS | 1107 | flgI | | | Flagellar P-ring protein |
 
+# Step 8:MLST
+Creating its environment `conda create -n MLST`
+
+Activating the environment `conda activate MLST`
+
+Confirming installation `MLST --version`
+## MLST usage
+Navigate to the directory with the fasta files
+ 
+ `mlst` "run mlst"
+ `_contigs.fasta*.fasta` "on any file with the specified extension"
+
+ `>` "move the outputs to"
+
+ `mlst_results.tsv` "the output directory"
+
+
+
 
 
 
