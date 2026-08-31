@@ -71,7 +71,7 @@ creating the output directory for Fastqc results `mkdir -p fastq-reports`
 `done`
 
 ### Output
-[fastqc report](https://github.com/Karen-Cherono/Bioinformatics-analysis-of-Proteus-mirabilis/blob/main/MHKILM790.R1.fastq.gz_trimmed_fastqc.html)
+[fastqc report](https://www.google.com/search?sca_esv=73a2acdb8bd961fc&rlz=1C1GCEU_enKE1144KE1145&sxsrf=APpeQnu5SMUM8knGUX4y2uBWgwj6DXovZQ:1788167030979&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cn05EoNqnRUpRtqDK_L3JtT8660sOZrehnVacdVZ6RjTwyooNuOSWPTI-tbhHtsd4rSbZGhgjMQUDBH8g9aktJzAkKARwY652_hexAy0gtUTHKL6FuoXWG3hxnUFRZcpGo77M0jy5n6-vcn5qAkOo-zN6B3ki4jgaI_ZRRoA2FkaZP6G4eVypEXWRjAMCxTqMxoynTg&q=an+html+report+for+a+short+read+fastqc+assembly+with+q+scores+aroug+38&sa=X&ved=2ahUKEwj5v7ilwcqWAxUm9gIHHTnpLFEQtKgLegQIFhAB&biw=1280&bih=585&dpr=1.5#sv=CAMSURoyKhBlLVpsTkxRVjZLWkdjV19NMg5abE5MUVY2S1pHY1dfTToOUEJDem56bWJpVFUtSU0gBCoXCgFzEhBlLVpsTkxRVjZLWkdjV19NGAEwARgHIJnS05gFSggQARgBIAEoAQ)
 
 # Step 3: Duplicate Removal
 Used bbmap tools 'Clumpify' to deduplicate the reads
