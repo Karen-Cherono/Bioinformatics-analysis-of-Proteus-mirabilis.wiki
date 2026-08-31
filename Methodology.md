@@ -71,6 +71,7 @@ creating the output directory for Fastqc results `mkdir -p fastq-reports`
 `done`
 
 ### Output
+[fastqc report](https://github.com/Karen-Cherono/Bioinformatics-analysis-of-Proteus-mirabilis/blob/main/MHKILM790.R1.fastq.gz_trimmed_fastqc.html)
 
 
 
