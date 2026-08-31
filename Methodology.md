@@ -37,6 +37,10 @@ confirm installation `bbmap.sh`
   `minlen=50` "discard reads less than 50bp after trimming"
 
 ### Output
+MHKILM790.R1.fastq.gz_trimmed.fastq.gz
+
+MHKILM790.R2.fastq.gz_trimmed.fastq.gz
+
 > Input             130064444reads     1934797874bases 
 
 > Qtrimmed          2629314reads       89259731bases
@@ -93,6 +97,10 @@ Making a directory for deduplicated reads or clumpify results `mkdir -p dedup_re
  `threads=6` "used 6 threads for efficiency"
 
 ### Output
+MHKILM790.R1.fastq_dedup.fastq.gz  
+
+MHKILM790.R2.fastq_dedup.fastq.gz
+
 > Reads in                976904
 
 > Clumps formed           85837
@@ -280,6 +288,8 @@ Navigate to the directory with the fasta files
 
  `mlst_results.tsv` "the output directory"
 ### Output
+mlst_results.tsv
+
 MHKILM790_contigs.fasta | proteus | ST | atpD(43) | dnaJ(86) | mdh(71) | pyrC(47) | recA(19) | rpoD(29)
 -- | -- | -- | -- | -- | -- | -- | -- | --
 MHKILM791_contigs.fasta | proteus | - | atpD(43) | dnaJ(~153) | mdh(97) | pyrC(58) | recA(35) | rpoD(42)
@@ -308,7 +318,7 @@ Installing its database `conda install -c conda-forge -c bioconda --strict-chann
  `MHKILM791_amr_results` "the output file"
 
 ### Output
-
+MHKILM790_amr_results.tsv  MHKILM792_amr_results.tsv
 
 Protein id | Contig id | Start | Stop | Strand | Element symbol | Element name | Scope | Type | Subtype | Class | Subclass | Method | Target length | Reference sequence length | % Coverage of reference | % Identity to reference | Alignment length | Closest reference accession | Closest reference name | HMM accession | HMM description
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -335,6 +345,8 @@ Confirming installation `abrivate --version`
 
 `MHKILM791_VFDB_results` "Output directory"
 ### Output
+MHKILM790_VFDB_results  MHKILM792_VFDB_results
+
 | FILE | SEQUENCE | START | END | STRAND | GENE | COVERAGE | COVERAGE_MAP | GAPS | %COVERAGE | %IDENTITY | DATABASE | ACCESSION | PRODUCT | RESISTANCE |
 |---|---|---:|---:|:---:|---|---|---|---|---:|---:|---|---|---|---|
 | MHKILM791_contigs.fasta | NODE_2_length_435426_cov_59.924865 | 397227 | 398093 | - | yopJ/yopP | 1-867/867 | ========/====== | 2/2 | 99.88 | 88.59 | vfdb | NP_395205 | (yopJ/yopP) type III secretion system effector YopP/YopJ acetyltransferase [TTSS (VF0140)] [Yersinia pestis CO92] | 
@@ -351,6 +363,10 @@ Used Plamid finder within abricate to screen for the plasmid replicons.
 
 `MHKILM795_plasmidfinder_results` "output directory"
 ### Output
+ MHKILM790_plasmidfinder_results
+
+ MHKILM791_plasmidfinder_results
+
 | FILE | SEQUENCE | START | END | STRAND | GENE | COVERAGE | COVERAGE_MAP | GAPS | %COVERAGE | %IDENTITY | DATABASE | ACCESSION | PRODUCT | RESISTANCE |
 |---|---|---:|---:|:---:|---|---|---|---|---:|---:|---|---|---|---|
 | MHKILM795_contigs.fasta | NODE_1969_length_153_cov_3.526316 | 18 | 146 | - | Col3M_1 | 29-157/157 | `..============` | 0/0 | 82.17 | 90.70 | plasmidfinder | JX514065 | Col3M_1__JX514065 | |
