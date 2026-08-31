@@ -182,9 +182,13 @@ Installing the tool `conda install -c bioconda -c conda-forge quast`
 
 Confirming installation and usage `Quast --help`
 
-Creating a directory for the quality output `
 
 ## Quast command 
+`quast.py` "Quast command"
+ 
+`home/karen/PM_raw_reads/spades_assemblies/MHKILM793_assemblies/contigs.fasta` "Path to the assembled fasta file" 
+
+`-o MHKILM793_quast_results` "Directory for the quality results results"
 
 
 
