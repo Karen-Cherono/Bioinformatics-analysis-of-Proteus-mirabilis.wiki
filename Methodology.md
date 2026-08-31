@@ -71,6 +71,7 @@ creating the output directory for Fastqc results `mkdir -p fastq-reports`
 `done`
 
 ### Output
-[file://wsl.localhost/Ubuntu-24.04/home/karen/PM_raw_reads/fastqc_reports/MHKILM790.R1.fastq.gz_trimmed_fastqc.html](https://your-link-here)
+
+
 
 
