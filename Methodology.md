@@ -307,6 +307,18 @@ Installing its database `conda install -c conda-forge -c bioconda --strict-chann
 
  `MHKILM791_amr_results` "the output file"
 
+### Output
+
+
+Protein id | Contig id | Start | Stop | Strand | Element symbol | Element name | Scope | Type | Subtype | Class | Subclass | Method | Target length | Reference sequence length | % Coverage of reference | % Identity to reference | Alignment length | Closest reference accession | Closest reference name | HMM accession | HMM description
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+NA | NODE_3_length_420013_cov_16.174953 | 250862 | 252055 | - | tet(J) | tetracycline efflux MFS transporter Tet(J) | core | AMR | AMR | TETRACYCLINE | TETRACYCLINE | BLASTX | 398 | 398 | 100 | 98.99 | 398 | WP_004245621.1 | tetracycline efflux MFS transporter Tet(J) | NA | NA
+NA | NODE_6_length_186270_cov_14.319792 | 118904 | 119554 | + | catA4 | type A-4 chloramphenicol O-acetyltransferase | core | AMR | AMR | PHENICOL | CHLORAMPHENICOL | BLASTX | 217 | 217 | 100 | 97.24 | 217 | WP_063843208.1 | type A-4 chloramphenicol O-acetyltransferase | NA | NA
+
+
+
+
+
 
 
 
