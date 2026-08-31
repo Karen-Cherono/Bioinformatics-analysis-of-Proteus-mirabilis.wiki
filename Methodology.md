@@ -305,7 +305,7 @@ Installing its database `conda install -c conda-forge -c bioconda --strict-chann
 
 `>` "Move the results to"
 
- `MHKILM791_amr_results` "the ouput directory"
+ `MHKILM791_amr_results` "the output file"
 
 
 
