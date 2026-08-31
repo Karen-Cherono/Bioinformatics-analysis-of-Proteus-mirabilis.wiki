@@ -299,11 +299,13 @@ Installing amfrinder `conda install -c bioconda amrfinder`
 Installing its database `conda install -c conda-forge -c bioconda --strict-channel-priority ncbi-amrfinderplus`
 
 ## AMRfinder usage
-amrfinder -n
+`amrfinder -n` "Running the tool using nucleotides as the input"
  
-MHKILM791_contigs.fasta 
->
- MHKILM791_amr_results
+`MHKILM791_contigs.fasta` "the fasta file input"
+
+`>` "Move the results to"
+
+ `MHKILM791_amr_results` "the ouput directory"
 
 
 
