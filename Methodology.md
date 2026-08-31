@@ -48,7 +48,7 @@ confirm installation `bbmap.sh`
 > Results           12595874reads      1843613679
 
 
-# Step 2;Quality of raw reads
+# Step 2:Quality of raw reads
 Used Fastqc to access the quality of trimmed raw reads.
 
 Creating an environment for the tool `conda create -n Fastqc`
@@ -73,7 +73,7 @@ creating the output directory for Fastqc results `mkdir -p fastq-reports`
 ### Output
 [fastqc report](https://www.google.com/search?sca_esv=73a2acdb8bd961fc&rlz=1C1GCEU_enKE1144KE1145&sxsrf=APpeQnu5SMUM8knGUX4y2uBWgwj6DXovZQ:1788167030979&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cn05EoNqnRUpRtqDK_L3JtT8660sOZrehnVacdVZ6RjTwyooNuOSWPTI-tbhHtsd4rSbZGhgjMQUDBH8g9aktJzAkKARwY652_hexAy0gtUTHKL6FuoXWG3hxnUFRZcpGo77M0jy5n6-vcn5qAkOo-zN6B3ki4jgaI_ZRRoA2FkaZP6G4eVypEXWRjAMCxTqMxoynTg&q=an+html+report+for+a+short+read+fastqc+assembly+with+q+scores+aroug+38&sa=X&ved=2ahUKEwj5v7ilwcqWAxUm9gIHHTnpLFEQtKgLegQIFhAB&biw=1280&bih=585&dpr=1.5#sv=CAMSURoyKhBlLVpsTkxRVjZLWkdjV19NMg5abE5MUVY2S1pHY1dfTToOUEJDem56bWJpVFUtSU0gBCoXCgFzEhBlLVpsTkxRVjZLWkdjV19NGAEwARgHIJnS05gFSggQARgBIAEoAQ)
 
-# Step 3: Duplicate Removal
+# Step 3:Duplicate Removal
 Used bbmap tools 'Clumpify' to deduplicate the reads
 Making a directory for deduplicated reads or clumpify results `mkdir -p dedup_reads`
 
@@ -103,7 +103,7 @@ Making a directory for deduplicated reads or clumpify results `mkdir -p dedup_re
 
 > Time                   "Time taken"
 
-# step 4: Assembly
+# step 4:Assembly
 Used spades for read assembly.
 
 Creating an environment `conda create -n spades`
@@ -146,7 +146,7 @@ Creating a directory for assembly output `mkdir -p sades_assemblies`
 
 > assembly_graph_with_scaffolds.gfa 
 
-#Step 6: Visualization 
+# Step 5:Visualization 
 Used bandage to visualize the assemblies
  
 Creating its environment `conda create -n Bandage`
@@ -170,6 +170,24 @@ Visualization command `Bandage`
 
 ### Output
 [Bandage image](https://www.google.com/search?sca_esv=73a2acdb8bd961fc&rlz=1C1GCEU_enKE1144KE1145&sxsrf=APpeQnsWaYTkNZUG6y6nlmaDl2hfyJF1rQ:1788166757845&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832a9BVCEiB2iPJNekNderQwJGZIG7YID1eBGNWasq2rzBIURiSCrdR156KVg_RXap7vnQU6QWmnWBznGVLK1G8RwKqb-b0QkaxkRO53Vx9o9L0b01hd_HGGlFoXR7dmdh0VaDVpBgWjPrUFHsZjzf4g6qRX4ADcn_9t0ACqu4LRiuKkxwCA&q=bandage+output+for+a+short+read+assembly&sa=X&ved=2ahUKEwit1JmjwMqWAxVk5AIHHcOvAEMQtKgLegQIFxAB&biw=1280&bih=585&dpr=1.5#sv=CAMSURoyKhBlLW82Y0NZV0NCQXdqRFRNMg5vNmNDWVdDQkF3akRUTToOUURfWE1PcXl6VlN4Nk0gBCoXCgFzEhBlLW82Y0NZV0NCQXdqRFRNGAEwARgHIJS8pKEGSggQARgBIAEoAQ)
+
+# Step 6:Assembly Quality
+Used Quast version 5.3.0 to access quality of assembled reads
+
+Creating its environment `conda create -n Quast`
+
+Activating the environment `conda activate Quast`
+
+Installing the tool `conda install -c bioconda -c conda-forge quast`
+
+Confirming installation and usage `Quast --help`
+
+Creating a directory for the quality output `
+
+## Quast command 
+
+
+
 
 
 
