@@ -326,6 +326,15 @@ Installing the tool `conda install -c conda-forge -c bioconda abricate`
 
 Confirming installation `abrivate --version`
 
+## Abricate usage
+`abricate --db vfdb` "Running abricate using the virulence finder database"
+ 
+`MHKILM791_contigs.fasta` "The input file" 
+
+`>` "Redirect the output to"
+
+`MHKILM791_VFDB_results` "Output directory"
+
 
 
 
