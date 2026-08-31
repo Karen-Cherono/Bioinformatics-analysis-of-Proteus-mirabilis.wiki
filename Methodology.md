@@ -1,5 +1,5 @@
 # Step 1:Read trimming
-I used BBmap tools for read trimming and duplicate removal.
+Used BBmap tools for read trimming and duplicate removal.
 
 To install bbmap create the environment to avoid conflict `conda create -n bbmap`,
  
@@ -46,3 +46,30 @@ confirm installation `bbmap.sh`
 > Total removed     410570reads        91184195bases
 
 > Results           12595874reads      1843613679
+
+
+# Step 2;Quality of raw reads
+Used Fastqc to access the quality of trimmed raw reads.
+
+Creating an environment for the tool `conda create -n Fastqc`
+
+Activating the environment `conda activate Fastqc`
+
+installing the tool `conda create -n fastqc -c bioconda -c conda-forge fastqc`
+
+Confirming installation `Fastqc --version`
+
+creating the output directory for Fastqc results `mkdir -p fastq-reports`
+
+## Fastqc
+`for FILE in trimmed_reads/*.fastq.gz;` "For any file in the specified directory with an extension *.fastq.gz"
+
+`do` 
+   
+`fastqc -o fastqc_reports "$FILE";` "fast qc command and the output directory"
+
+`done`
+
+### Output
+
+
