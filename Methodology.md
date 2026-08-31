@@ -73,8 +73,24 @@ creating the output directory for Fastqc results `mkdir -p fastq-reports`
 ### Output
 [fastqc report](https://github.com/Karen-Cherono/Bioinformatics-analysis-of-Proteus-mirabilis/blob/main/MHKILM790.R1.fastq.gz_trimmed_fastqc.html)
 
-#Step 3: Duplicate Removal
+# Step 3: Duplicate Removal
 Used bbmap tools 'Clumpify' to deduplicate the reads
+Making a directory for deduplicated reads or clumpify results `mkdir -p dedup_reads`
+
+## deduplicating
+ `clumpify.sh` "deduplication command" 
+
+ `in1=MHKILM790.R1.fastq.gz_trimmed.fastq.gz` "input read1"
+
+ `in2=MHKILM790.R2.fastq.gz_trimmed.fastq.gz` "input read2" 
+
+ `out1=MHKILM790.R1.fastq_dedup.fastq.gz` "directory for read1 output" 
+
+ `out2=MHKILM790.R2.fastq_dedup.fastq.gz` "directory for read2 output" 
+ 
+ `dedupe` "deduplication command"  
+
+ `threads=6` "used 6 threads for efficiency"
 
 
 
