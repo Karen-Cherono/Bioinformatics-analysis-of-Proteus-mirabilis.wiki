@@ -205,31 +205,52 @@ Confirming installation and usage `Quast --help`
     
 > report.tsv  
 
-> Assembly	    contigs
+|Assembly|	    |contigs|
 ***
 
-contigs (>= 0 bp)	151
-contigs (>= 1000 bp)	44
-contigs (>= 5000 bp)	39
-contigs (>= 10000 bp)	37
-contigs (>= 25000 bp)	32
-contigs (>= 50000 bp)	18
-Total length (>= 0 bp)	4073084
-Total length (>= 1000 bp)	4051252
-Total length (>= 5000 bp)	4040135
-Total length (>= 10000 bp)	4025699
-Total length (>= 25000 bp)	3941233
-Total length (>= 50000 bp)	3473244
-contigs	52
-Largest contig	567982
-Total length	4055884
-GC (%)	38.48
-N50	186270
-N90	38512
-auN	265286.1
-L50	6
-L90	23
-N's per 100 kbp	0.00
+|contigs (>= 0 bp)|	|151| 
+
+|contigs (>= 1000 bp)|	|44|
+
+|contigs (>= 5000 bp)|	|39|
+
+|contigs (>= 10000 bp)|	|37|
+
+|contigs (>= 25000 bp)|	|32|
+
+|contigs (>= 50000 bp)|	|18|
+
+|Total length (>= 0 bp)|	|4073084|
+
+|Total length (>= 1000 bp)|	|4051252|
+
+|Total length (>= 5000 bp)|	|4040135|
+
+|Total length (>= 10000 bp)|	|4025699|
+
+|Total length (>= 25000 bp)|	|3941233|
+
+|Total length (>= 50000 bp)|	|3473244|
+
+|contigs|	|52|
+
+|Largest contig|	|567982|
+
+|Total length|	|4055884|
+
+|GC (%)|	|38.48|
+
+|N50|	|186270|
+
+|N90|	|38512|
+
+|auN|	|265286.1|
+
+|L50|	|6|
+
+|L90|	|23|
+
+|N's per 100 kbp|	|0.00|
 
 
 
