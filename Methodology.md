@@ -73,6 +73,9 @@ creating the output directory for Fastqc results `mkdir -p fastq-reports`
 ### Output
 [fastqc report](https://github.com/Karen-Cherono/Bioinformatics-analysis-of-Proteus-mirabilis/blob/main/MHKILM790.R1.fastq.gz_trimmed_fastqc.html)
 
+#Step 3: Duplicate Removal
+Used bbmap tools 'Clumpify' to deduplicate the reads
+
 
 
 
