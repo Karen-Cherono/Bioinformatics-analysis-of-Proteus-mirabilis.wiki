@@ -103,6 +103,30 @@ Making a directory for deduplicated reads or clumpify results `mkdir -p dedup_re
 
 > Time                   "Time taken"
 
+# step 4: Assembly
+Used spades for read assembly.
+
+Creating an environment `conda create -n spades`
+
+Activating the environment `conda activate spades`
+
+Instaling the tool `conda install -c bioconda -c conda-forge spades`
+
+Confirming installation `spades --version`
+
+Creating a directory for assembly output `mkdir -p sades_assemblies`
+
+## Assembly
+  `spades.py` "Assembly command since its a python tool" 
+ 
+  `-1 MHKILM791.R1.fastq_dedup.fastq.gz` "read1 input" 
+ 
+  `-2 MHKILM791.R2.fastq_dedup.fastq.gz` "read2 input" 
+  
+  `-o MHKILM791_assemblies` "output directory"
+
+
+
 
 
 
