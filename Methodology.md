@@ -279,6 +279,17 @@ Navigate to the directory with the fasta files
  `>` "move the outputs to"
 
  `mlst_results.tsv` "the output directory"
+### Output
+MHKILM790_contigs.fasta | proteus | - | atpD(43) | dnaJ(86) | mdh(71) | pyrC(47) | recA(19) | rpoD(29)
+-- | -- | -- | -- | -- | -- | -- | -- | --
+MHKILM791_contigs.fasta | proteus | - | atpD(43) | dnaJ(~153) | mdh(97) | pyrC(58) | recA(35) | rpoD(42)
+MHKILM792_contigs.fasta | proteus | 418 | atpD(1) | dnaJ(72) | mdh(6) | pyrC(94) | recA(19) | rpoD(39)
+MHKILM793_contigs.fasta | proteus | 186 | atpD(43) | dnaJ(72) | mdh(6) | pyrC(126) | recA(19) | rpoD(34)
+MHKILM794_contigs.fasta | proteus | 547 | atpD(42) | dnaJ(72) | mdh(10) | pyrC(67) | recA(19) | rpoD(20)
+MHKILM795_contigs.fasta | proteus | - | atpD(43) | dnaJ(81) | mdh(48) | pyrC(154) | recA(~33) | rpoD(68)
+
+
+
 
 
 
