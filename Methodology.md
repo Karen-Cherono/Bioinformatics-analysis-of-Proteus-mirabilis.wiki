@@ -339,6 +339,27 @@ Confirming installation `abrivate --version`
 |---|---|---:|---:|:---:|---|---|---|---|---:|---:|---|---|---|---|
 | MHKILM791_contigs.fasta | NODE_2_length_435426_cov_59.924865 | 397227 | 398093 | - | yopJ/yopP | 1-867/867 | ========/====== | 2/2 | 99.88 | 88.59 | vfdb | NP_395205 | (yopJ/yopP) type III secretion system effector YopP/YopJ acetyltransferase [TTSS (VF0140)] [Yersinia pestis CO92] | 
 
+# Step 11:Plasmid Replicon Screening
+Used Plamid finder within abricate to screen for the plasmid replicons.
+
+## Plasmidfinder usage
+`abricate --db plasmidfinder` "Running plasmid finder using the plasmid finder database" 
+
+`MHKILM795_contigs.fasta` "Input file" 
+
+`> ` "redirect the output to"
+
+`MHKILM795_plasmidfinder_results` "output directory"
+### Output
+| FILE | SEQUENCE | START | END | STRAND | GENE | COVERAGE | COVERAGE_MAP | GAPS | %COVERAGE | %IDENTITY | DATABASE | ACCESSION | PRODUCT | RESISTANCE |
+|---|---|---:|---:|:---:|---|---|---|---|---:|---:|---|---|---|---|
+| MHKILM795_contigs.fasta | NODE_1969_length_153_cov_3.526316 | 18 | 146 | - | Col3M_1 | 29-157/157 | `..============` | 0/0 | 82.17 | 90.70 | plasmidfinder | JX514065 | Col3M_1__JX514065 | |
+| MHKILM795_contigs.fasta | NODE_2306_length_148_cov_26.690141 | 8 | 136 | + | Col3M_1 | 29-157/157 | `..============` | 0/0 | 82.17 | 91.47 | plasmidfinder | JX514065 | Col3M_1__JX514065 | |
+| MHKILM795_contigs.fasta | NODE_2919_length_139_cov_19.758065 | 6 | 134 | + | Col3M_1 | 29-157/157 | `..============` | 0/0 | 82.17 | 91.47 | plasmidfinder | JX514065 | Col3M_1__JX514065 | |
+| MHKILM795_contigs.fasta | NODE_771_length_705_cov_5559.777070 | 515 | 669 | - | Col3M_1 | 3-157/157 | `========/======` | 2/2 | 98.09 | 87.82 | plasmidfinder | JX514065 | Col3M_1__JX514065 | 
+
+
+
 
 
 
