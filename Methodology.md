@@ -288,6 +288,23 @@ MHKILM793_contigs.fasta | proteus | 186 | atpD(43) | dnaJ(72) | mdh(6) | pyrC(12
 MHKILM794_contigs.fasta | proteus | 547 | atpD(42) | dnaJ(72) | mdh(10) | pyrC(67) | recA(19) | rpoD(20)
 MHKILM795_contigs.fasta | proteus | - | atpD(43) | dnaJ(81) | mdh(48) | pyrC(154) | recA(~33) | rpoD(68)
 
+#Step 9:Antimicrobial Resistance
+Used AMRfinder to screen for AMR genes.
+Creating its environment ` conda create -n amrfinder`
+
+Activating the environment `conda activate amrfinder`
+
+Installing amfrinder `conda install -c bioconda amrfinder`
+
+Installing its database `conda install -c conda-forge -c bioconda --strict-channel-priority ncbi-amrfinderplus`
+
+## AMRfinder usage
+amrfinder -n
+ 
+MHKILM791_contigs.fasta 
+>
+ MHKILM791_amr_results
+
 
 
 
