@@ -126,7 +126,26 @@ Creating a directory for assembly output `mkdir -p sades_assemblies`
   `-o MHKILM791_assemblies` "output directory"
 
 ### Output
+> before_rr.fasta 
 
+> input_dataset.yaml
+  
+> run_spades.sh
+    
+> spades.log
+
+> assembly_graph.fastg 
+                     
+> contigs.paths 
+                  
+> run_spades.yaml  
+
+> assembly_graph_after_simplification.gfa 
+          
+> scaffolds.fasta
+
+> assembly_graph_with_scaffolds.gfa 
+       
 
 
 
