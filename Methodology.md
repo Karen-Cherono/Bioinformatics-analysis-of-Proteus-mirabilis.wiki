@@ -92,6 +92,17 @@ Making a directory for deduplicated reads or clumpify results `mkdir -p dedup_re
 
  `threads=6` "used 6 threads for efficiency"
 
+### Output
+> Reads in                976904
+
+> Clumps formed           85837
+         
+> Reads out               934838
+
+> Base out                135878771
+
+> Time                   "Time taken"
+
 
 
 
