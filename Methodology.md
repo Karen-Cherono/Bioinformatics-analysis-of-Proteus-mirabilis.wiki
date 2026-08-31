@@ -315,6 +315,17 @@ Protein id | Contig id | Start | Stop | Strand | Element symbol | Element name |
 NA | NODE_3_length_420013_cov_16.174953 | 250862 | 252055 | - | tet(J) | tetracycline efflux MFS transporter Tet(J) | core | AMR | AMR | TETRACYCLINE | TETRACYCLINE | BLASTX | 398 | 398 | 100 | 98.99 | 398 | WP_004245621.1 | tetracycline efflux MFS transporter Tet(J) | NA | NA
 NA | NODE_6_length_186270_cov_14.319792 | 118904 | 119554 | + | catA4 | type A-4 chloramphenicol O-acetyltransferase | core | AMR | AMR | PHENICOL | CHLORAMPHENICOL | BLASTX | 217 | 217 | 100 | 97.24 | 217 | WP_063843208.1 | type A-4 chloramphenicol O-acetyltransferase | NA | NA
 
+# Step 10:Virulence screening
+Used Abricate for virulence genes screening.
+
+Creating its environment `conda create -n abricate`
+
+Activating the environment `conda activate abricate`
+
+Installing the tool `conda install -c conda-forge -c bioconda abricate`
+
+Confirming installation `abrivate --version`
+
 
 
 
