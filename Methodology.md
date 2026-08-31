@@ -230,6 +230,44 @@ Confirming installation and usage `Quast --help`
 | L90 | 23 |
 | N's per 100 kbp | 0.00 |
 
+# Step 7:Genome annotation
+Used proka to annotate the genomes.
+
+Creating its environment `conda create -n prokka`
+
+Activating the environment `conda activate prokka`
+
+Installing the tool `conda install prokka`
+
+Confirming installation `prokka --version`
+
+## Prokka usage
+`prokka` "annotation comand" 
+
+`--outdir MHKILM790_prokka_results` "Directory for the annotatio output"
+ 
+`MHKILM790_contigs.fasta` "input file"
+### Output
+> PROKKA_08042026.tsv
+
+> PROKKA_08042026.txt
+
+| locus_tag | ftype | length_bp | gene | EC_number | COG | product |
+|---|---|---:|---|---|---|---|
+| FNBMNFLN_00001 | CDS | 657 | flgA | | | Flagella basal body P-ring formation protein FlgA |
+| FNBMNFLN_00002 | CDS | 414 | flgB | | | Flagellar basal body rod protein FlgB |
+| FNBMNFLN_00003 | CDS | 405 | flgC | | | Flagellar basal-body rod protein FlgC |
+| FNBMNFLN_00004 | CDS | 801 | flgD | | | Basal-body rod modification protein FlgD |
+| FNBMNFLN_00005 | CDS | 1221 | flgE | | | Flagellar hook protein FlgE |
+| FNBMNFLN_00006 | CDS | 756 | flgF | | | Flagellar basal-body rod protein FlgF |
+| FNBMNFLN_00007 | CDS | 783 | flgG | | | Flagellar basal-body rod protein FlgG |
+| FNBMNFLN_00008 | CDS | 744 | flgH | | | Flagellar L-ring protein |
+| FNBMNFLN_00009 | CDS | 1107 | flgI | | | Flagellar P-ring protein |
+
+
+
+
+
 
 
 
