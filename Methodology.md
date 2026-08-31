@@ -334,6 +334,12 @@ Confirming installation `abrivate --version`
 `>` "Redirect the output to"
 
 `MHKILM791_VFDB_results` "Output directory"
+### Output
+| FILE | SEQUENCE | START | END | STRAND | GENE | COVERAGE | COVERAGE_MAP | GAPS | %COVERAGE | %IDENTITY | DATABASE | ACCESSION | PRODUCT | RESISTANCE |
+|---|---|---:|---:|:---:|---|---|---|---|---:|---:|---|---|---|---|
+| MHKILM791_contigs.fasta | NODE_2_length_435426_cov_59.924865 | 397227 | 398093 | - | yopJ/yopP | 1-867/867 | ========/====== | 2/2 | 99.88 | 88.59 | vfdb | NP_395205 | (yopJ/yopP) type III secretion system effector YopP/YopJ acetyltransferase [TTSS (VF0140)] [Yersinia pestis CO92] | 
+
+
 
 
 
