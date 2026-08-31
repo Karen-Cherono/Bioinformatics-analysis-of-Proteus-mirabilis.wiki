@@ -125,6 +125,9 @@ Creating a directory for assembly output `mkdir -p sades_assemblies`
   
   `-o MHKILM791_assemblies` "output directory"
 
+### Output
+
+
 
 
 
