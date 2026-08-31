@@ -145,6 +145,37 @@ Creating a directory for assembly output `mkdir -p sades_assemblies`
 > scaffolds.fasta
 
 > assembly_graph_with_scaffolds.gfa 
+
+#Step 6: Visualization 
+Used bandage to visualize the assemblies
+ 
+Creating its environment `conda create -n Bandage`
+
+Activating the environment `conda activate Bandage`
+
+Installing the tool `conda install -c bioconda -c conda-forge bandage`
+
+Confirming installation `Bandage --version`
+
+Visualization command `Bandage`
+
+## Bandage usage
+> File
+
+> Load graph
+
+> Locate <assembly_graph.fastg>
+
+> Draw graph
+
+### Output
+![Bandage output](https://www.google.com/search?sca_esv=73a2acdb8bd961fc&rlz=1C1GCEU_enKE1144KE1145&sxsrf=APpeQnsWaYTkNZUG6y6nlmaDl2hfyJF1rQ:1788166757845&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832a9BVCEiB2iPJNekNderQwJGZIG7YID1eBGNWasq2rzBIURiSCrdR156KVg_RXap7vnQU6QWmnWBznGVLK1G8RwKqb-b0QkaxkRO53Vx9o9L0b01hd_HGGlFoXR7dmdh0VaDVpBgWjPrUFHsZjzf4g6qRX4ADcn_9t0ACqu4LRiuKkxwCA&q=bandage+output+for+a+short+read+assembly&sa=X&ved=2ahUKEwit1JmjwMqWAxVk5AIHHcOvAEMQtKgLegQIFxAB&biw=1280&bih=585&dpr=1.5#sv=CAMSURoyKhBlLW82Y0NZV0NCQXdqRFRNMg5vNmNDWVdDQkF3akRUTToOUURfWE1PcXl6VlN4Nk0gBCoXCgFzEhBlLW82Y0NZV0NCQXdqRFRNGAEwARgHIJS8pKEGSggQARgBIAEoAQ)
+
+
+
+
+
+
        
 
 
