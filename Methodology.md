@@ -206,7 +206,7 @@ Confirming installation and usage `Quast --help`
 > report.tsv  
 
 |Assembly|	    |contigs|
-***
+|--------||----------|
 
 |contigs (>= 0 bp)|	|151| 
 
